@@ -1,0 +1,31 @@
+[project]
+name = "videorag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "wiem", email = "wiemdabbaghi29@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "av>=19.0.2",
+    "chromadb>=1.5.9",
+    "langchain-chroma>=1.2.0",
+    "numpy>=2.5.5",
+    "open-clip-torch>=4.2.2",
+    "opencv-python>=5.1.0.95",
+    "pillow>=13.0.0",
+    "protobuf>=7.36.2",
+    "sentencepiece>=0.2.3",
+    "streamlit>=1.68.0",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+    "transformers>=5.27.0",
+]
+
+[project.scripts]
+videorag = "videorag:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"

@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+data/frames/
+data/chroma_db/
+data/video_courante.txt
+.streamlit/secrets.toml
