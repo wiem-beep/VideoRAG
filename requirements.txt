@@ -184,7 +184,7 @@ numpy==2.5.5
     #   chromadb
     #   langchain-chroma
     #   onnxruntime
-    #   opencv-python
+    #   opencv-python-headless
     #   pandas
     #   pydeck
     #   streamlit
@@ -240,7 +240,7 @@ onnxruntime==1.32.0
     # via chromadb
 open-clip-torch==4.2.2
     # via videorag
-opencv-python==5.1.0.95
+opencv-python-headless==5.1.0.95
     # via videorag
 opentelemetry-api==1.46.1
     # via
